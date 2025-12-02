@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: eloquent-cannon-1901a7a414-srv
+spec:
+  selector:
+    app: eloquent-cannon-1901a7a414
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
